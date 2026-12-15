@@ -151,9 +151,9 @@ button:disabled {
   border-color: var(--line);
 }
 button.pri {
-  background: var(--acc);
+  background: none;
   border-color: var(--acc);
-  color: var(--accInk);
+  color: var(--acc);
   font-weight: 700;
 }
 button.pri:hover {
